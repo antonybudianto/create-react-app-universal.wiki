@@ -1,4 +1,4 @@
-This is how you integrate React Router into server side rendering:
+This is how you integrate [React Router](https://github.com/ReactTraining/react-router) into server side rendering:
 
 ```js
 // server/src/app.js

@@ -1,5 +1,7 @@
 Welcome to the create-react-app-universal wiki!
 
+> This repo will be **deprecated** soon, please move to https://github.com/antonybudianto/cra-universal
+
 Now you can start your own [Create React App](https://github.com/facebookincubator/create-react-app) server with simple setup:
 - Copy `./server` into your create-react-app project root
 

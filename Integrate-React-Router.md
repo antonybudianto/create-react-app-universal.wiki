@@ -25,7 +25,7 @@ function handleUniversalRender(req, res) {
 }
 ```
 
-**Note:** Make sure `App.js` didn't render `BrowserRouter`, wrap `BrowserRouter` on `src/index.js`
+**Note:** Make sure `App.js` didn't render `BrowserRouter`, and wrap `BrowserRouter` on `src/index.js`
 
 ```js
 // src/index.js

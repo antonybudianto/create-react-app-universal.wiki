@@ -1,6 +1,8 @@
 This is how you integrate React Router into server side rendering:
 
 ```js
+// server/src/app.js
+
 const app = createReactAppExpress({
   clientBuildPath,
   universalRender: handleUniversalRender
@@ -24,3 +26,14 @@ function handleUniversalRender(req, res) {
 ```
 
 **Note:** Make sure `App.js` didn't render `BrowserRouter`, wrap `BrowserRouter` on `src/index.js`
+
+```js
+// src/index.js
+
+render(
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>,
+  document.getElementById('root')
+);
+```

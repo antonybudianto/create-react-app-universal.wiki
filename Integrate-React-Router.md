@@ -1,0 +1,26 @@
+This is how you integrate React Router into server side rendering:
+
+```js
+const app = createReactAppExpress({
+  clientBuildPath,
+  universalRender: handleUniversalRender
+});
+
+function handleUniversalRender(req, res) {
+  const context = {};
+  const markup = renderToString(
+    <StaticRouter location={req.url} context={context}>
+      <App />
+    </StaticRouter>
+  );
+
+  if (context.url) {
+    res.redirect(301, context.url);
+    return null;
+  }
+
+  return markup;
+}
+```
+
+**Note:** Make sure `App.js` didn't render `BrowserRouter`, wrap `BrowserRouter` on `src/index.js`
